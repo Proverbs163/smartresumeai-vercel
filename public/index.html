@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmartResume AI</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>SmartResume AI</h1>
+    <p class="tag">Build a clean resume & cover letter using AI — free</p>
+  </header>
+  <main class="container">
+    <section class="form-card">
+      <h2>Candidate Info</h2>
+      <div class="grid">
+        <input id="name" placeholder="Full name" />
+        <input id="email" placeholder="Email" />
+        <input id="phone" placeholder="Phone" />
+        <input id="jobTitle" placeholder="Target job title (e.g. Software Engineer)" />
+        <textarea id="summary" placeholder="Short professional summary"></textarea>
+        <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+      </div>
+      <h3>Experience (one per line):</h3>
+      <textarea id="experiences" placeholder="Format: Title | Company | start - end | short description"></textarea>
+      <h3>Education (one per line):</h3>
+      <textarea id="education" placeholder="Format: Degree | School | year | short note"></textarea>
+      <div class="row">
+        <select id="tone">
+          <option>professional</option>
+          <option>friendly</option>
+          <option>concise</option>
+        </select>
+        <select id="language">
+          <option>English</option>
+          <option>Spanish</option>
+          <option>French</option>
+        </select>
+        <button id="generateBtn">Generate</button>
+        <button id="saveLocal">Save (local)</button>
+        <button id="loadLocal">Load (local)</button>
+      </div>
+      <p class="note">Your OpenAI key is kept on the server. This demo does not store user data permanently.</p>
+    </section>
+    <section class="result-card">
+      <h2>Generated Resume</h2>
+      <pre id="resumePreview" class="preview"></pre>
+      <h2>Cover Letter</h2>
+      <pre id="coverPreview" class="preview"></pre>
+      <div class="row">
+        <button id="downloadPdfClient">Download PDF (Client-side)</button>
+        <button id="downloadPdfServer">Download PDF (Server-side)</button>
+        <a id="donateLink" href="https://www.buymeacoffee.com/" target="_blank" class="donate">Donate</a>
+      </div>
+      <div class="ad-slot">Ad slot — place your AdSense unit here</div>
+    </section>
+  </main>
+  <footer class="footer">Made with ♥ • SmartResume AI</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

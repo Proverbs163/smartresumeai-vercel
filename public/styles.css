@@ -1,0 +1,18 @@
+:root{ --bg:#f8fafc; --card:#ffffff; --accent:#2563eb; --muted:#6b7280 }
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:#111}
+.topbar{background:linear-gradient(90deg,#0ea5e9,#6366f1);color:white;padding:18px 20px}
+.topbar h1{margin:0;font-size:20px}
+.topbar .tag{margin:4px 0 0;font-size:13px;opacity:0.95}
+.container{display:flex;gap:20px;padding:20px;align-items:flex-start;flex-wrap:wrap}
+.form-card,.result-card{background:var(--card);box-shadow:0 6px 18px rgba(15,23,42,0.06);padding:18px;border-radius:12px;flex:1;min-width:320px}
+.form-card{max-width:640px}
+.grid input, .grid textarea, textarea, input, select{width:100%;padding:10px;margin:6px 0;border-radius:8px;border:1px solid #e6edf3}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.note{font-size:12px;color:var(--muted);margin-top:6px}
+.preview{background:#0f172a;color:#e6eef8;padding:12px;border-radius:8px;min-height:120px;overflow:auto}
+.ad-slot{margin-top:12px;padding:12px;border:1px dashed #c7d2fe;border-radius:8px;text-align:center;color:var(--muted')}
+.donate{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;text-decoration:none}
+.footer{text-align:center;padding:12px;color:var(--muted)}
+button{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+button:disabled{opacity:0.6}
+@media (max-width:900px){.container{flex-direction:column;padding:12px}}

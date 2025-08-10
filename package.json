@@ -1,0 +1,16 @@
+{
+  "name": "smartresumeai-vercel",
+  "version": "1.0.0",
+  "description": "SmartResumeAI - Vercel-ready (serverless) AI resume & cover letter generator",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node server.js",
+    "build": "echo 'No build step' && exit 0"
+  },
+  "dependencies": {
+    "openai": "^4.9.0",
+    "pdfkit": "^0.13.0",
+    "dotenv": "^16.0.0",
+    "helmet": "^7.0.0"
+  }
+}
